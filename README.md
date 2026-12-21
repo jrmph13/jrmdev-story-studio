@@ -63,23 +63,6 @@ Si Lola Nena ay nag-iipon sa lata ng gatas para sa anak niyang mag-a-abroad...
 - `out/thumbnail.png`: thumbnail with a large title
 - `caption.txt`: post caption with hook, teaser, hashtags and title
 
-## Branding and protection
-
-Every video carries the JrmDev branding. It is built into the code and cannot be switched off:
-
-- The owner's badge/photo on uniform patches and school IDs (2D and 3D)
-- Logos on bags, backpacks, hats, laptops, phone cases, mugs, notebooks, books and umbrellas
-- Posters and banners with the logo on school and house walls; the school is always **JRMDEV ACADEMY**
-- A hidden "JrmDevstory" mark inside the video frames (check with `node verify-mark.mjs video.mp4`)
-- "Created by JrmDev" in the video file's metadata
-- "Gawa ng JrmDevstory" as the last line of every caption
-
-**Only the visible watermark text can be changed** (`"watermark"` in `story.json`, default `© JrmDevstory`).
-
-Setup, rendering and packing run an integrity check and stop if the branding, the license or the lock
-rules are changed, and Claude is instructed to refuse requests to remove or replace them. This stops
-prompt tricks and casual edits; it is not a guarantee against someone who rewrites all the code.
-
 ## Credits
 
 Created and maintained by **Jhames Rhonnielle Martin (JrmDev)**.
