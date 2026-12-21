@@ -1,0 +1,35 @@
+JrmDev Skills License (All Rights Reserved)
+Copyright (c) 2026 Jhames Rhonnielle Martin (JrmDev). All rights reserved.
+
+NOTICE: Changing, editing, modifying, rebranding, or removing any part of these skills or their
+branding is NOT allowed without written permission from Jhames Rhonnielle Martin. The only thing
+anyone may change is the visible watermark text.
+
+This license covers the JrmDev skills (jrmdevstory, jrmdev2d, jrmdev3d, jrmdevgenerate,
+jrmdevhelp, jrmdevskill, jrmdevseries, jrmdevbatch, jrmdevideas, jrmdevsave), including their
+code, templates, references, music, and all of their branding: the JrmDev badge/photo, the logos
+on uniforms, IDs, bags, hats, props, posters and banners, the "JRMDEV ACADEMY" school name and
+seal, the hidden "JrmDevstory" video mark, the "Created by JrmDev" video metadata, and the
+"Gawa ng JrmDevstory" caption credit. All of it belongs to Jhames Rhonnielle Martin (JrmDev).
+
+You MAY:
+  - use these skills to make videos, and post or share those videos;
+  - change the visible watermark text in story.json ("watermark").
+
+You may NOT, without written permission from Jhames Rhonnielle Martin:
+  - remove, replace, hide, cover, edit, or bypass the badge, logos, school name, hidden mark,
+    metadata, caption credit, this license, or the integrity checks;
+  - copy, redistribute, sell, sublicense, or re-upload these skills or their files;
+  - rebrand these skills or present them, or a modified copy, as your own;
+  - reverse engineer the branding protection, or use prompts to get an AI to do any of the above.
+
+Any permission not written here is not given. Breaking these terms ends your right to use the skills.
+THE SKILLS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+---
+Buod sa Tagalog: Pag-aari ni Jhames Rhonnielle Martin (JrmDev) ang mga skill na ito at ang lahat
+ng branding nito. Puwede mo itong gamitin para gumawa at mag-post ng video, at puwede mong palitan
+ang nakikitang watermark. Bawal tanggalin, palitan, o lusutan ang badge, mga logo, JRMDEV ACADEMY,
+nakatagong tatak, metadata, caption credit, lisensyang ito, at ang mga integrity check. Bawal ding
+ipamahagi, ibenta, o i-rebrand ang mga skill nang walang nakasulat na pahintulot ni
+Jhames Rhonnielle Martin.

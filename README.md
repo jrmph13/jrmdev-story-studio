@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="JrmDev: paste a story, get a finished animated video" width="100%" />
+<img src="skills/jrmdevstory/docs/banner.png" alt="JrmDev: paste a story, get a finished animated video" width="100%" />
 
 # JrmDev Skills
 
@@ -8,15 +8,15 @@
 
 **10 Claude skills that turn a Tagalog, Taglish or English story into a ready-to-post animated video.**
 
-<img src="docs/badges/claude.svg" alt="Claude Skills" />
-<img src="docs/badges/remotion.svg" alt="Made with Remotion" />
-<img src="docs/badges/threejs.svg" alt="three.js" />
-<img src="docs/badges/react.svg" alt="React 18" />
-<img src="docs/badges/license.svg" alt="License: All rights reserved" />
+<img src="skills/jrmdevstory/docs/badges/claude.svg" alt="Claude Skills" />
+<img src="skills/jrmdevstory/docs/badges/remotion.svg" alt="Made with Remotion" />
+<img src="skills/jrmdevstory/docs/badges/threejs.svg" alt="three.js" />
+<img src="skills/jrmdevstory/docs/badges/react.svg" alt="React 18" />
+<img src="skills/jrmdevstory/docs/badges/license.svg" alt="License: All rights reserved" />
 <br>
-<img src="docs/badges/version.svg" alt="10 skills" />
-<img src="docs/badges/lang.svg" alt="Tagalog, Taglish, English" />
-<img src="docs/badges/formats.svg" alt="Formats" />
+<img src="skills/jrmdevstory/docs/badges/version.svg" alt="10 skills" />
+<img src="skills/jrmdevstory/docs/badges/lang.svg" alt="Tagalog, Taglish, English" />
+<img src="skills/jrmdevstory/docs/badges/formats.svg" alt="Formats" />
 
 **Made by Jhames Rhonnielle Martin (JrmDev)**
 
@@ -67,7 +67,7 @@ Si Lola Nena ay nag-iipon sa lata ng gatas para sa anak niyang mag-a-abroad...
 ## 🔄 How it works
 
 <div align="center">
-<img src="docs/pipeline.png" alt="Story, script, voice, scenes, sound, export" width="100%" />
+<img src="skills/jrmdevstory/docs/pipeline.png" alt="Story, script, voice, scenes, sound, export" width="100%" />
 </div>
 
 1. **Story:** paste your story, or let `/jrmdevgenerate` write one.
@@ -156,12 +156,12 @@ Si Lola Nena ay nag-iipon sa lata ng gatas para sa anak niyang mag-a-abroad...
 
 | | |
 |:---:|:---:|
-| <img src="docs/scenes.jpg" width="420" /><br>**Scenes in 2D and 3D** | <img src="docs/styles.jpg" width="420" /><br>**Styles** |
-| <img src="docs/eskwela.jpg" width="420" /><br>**Eskwela (3D school)** | <img src="docs/places.jpg" width="420" /><br>**3D places** |
-| <img src="docs/expressions.jpg" width="420" /><br>**Expressions** | <img src="docs/hair.jpg" width="420" /><br>**Detailed 3D hair** |
-| <img src="docs/flashback-chat.jpg" width="420" /><br>**Flashbacks and text messages** | <img src="docs/vehicles.jpg" width="420" /><br>**Vehicles** |
+| <img src="skills/jrmdevstory/docs/scenes.jpg" width="420" /><br>**Scenes in 2D and 3D** | <img src="skills/jrmdevstory/docs/styles.jpg" width="420" /><br>**Styles** |
+| <img src="skills/jrmdevstory/docs/eskwela.jpg" width="420" /><br>**Eskwela (3D school)** | <img src="skills/jrmdevstory/docs/places.jpg" width="420" /><br>**3D places** |
+| <img src="skills/jrmdevstory/docs/expressions.jpg" width="420" /><br>**Expressions** | <img src="skills/jrmdevstory/docs/hair.jpg" width="420" /><br>**Detailed 3D hair** |
+| <img src="skills/jrmdevstory/docs/flashback-chat.jpg" width="420" /><br>**Flashbacks and text messages** | <img src="skills/jrmdevstory/docs/vehicles.jpg" width="420" /><br>**Vehicles** |
 
-<img src="docs/house.jpg" width="860" /><br>**Filipino homes**
+<img src="skills/jrmdevstory/docs/house.jpg" width="860" /><br>**Filipino homes**
 
 </div>
 
@@ -183,16 +183,18 @@ Si Lola Nena ay nag-iipon sa lata ng gatas para sa anak niyang mag-a-abroad...
 | `/jrmdevhelp` | ❓ All commands, options and examples. |
 
 > [!NOTE]
-> `jrmdevstory` is the engine. The other nine skills are shortcuts that load it, so install it first.
+> `jrmdevstory` is the engine. The other nine skills are shortcuts that load it. The plugin installs all 10 at once.
 
 ---
 
 ## 🚀 Quick start
 
-**1. Install the skills**
+**1. Install**
 
-Upload `jrmdevstory.skill` first, then the other nine `.skill` files, in the Skills section of
-Claude's settings.
+- **Plugin (recommended):** add `jrmdev-story-studio-plugin.zip` as a plugin in Claude. All 10 skills
+  install together.
+- **Skills one by one:** upload `jrmdevstory.skill` first, then the other nine `.skill` files, in the
+  Skills section of Claude's settings.
 
 **2. Add a voice key** (or attach your own recording)
 
@@ -270,17 +272,17 @@ Put options on the first line of any command.
 
 <div align="center">
 
-<img src="docs/badges/tile-claude.svg" alt="Claude" />
-<img src="docs/badges/tile-remotion.svg" alt="Remotion" />
-<img src="docs/badges/tile-three.svg" alt="three.js" />
-<img src="docs/badges/tile-react.svg" alt="React" />
-<img src="docs/badges/tile-ts.svg" alt="TypeScript" />
+<img src="skills/jrmdevstory/docs/badges/tile-claude.svg" alt="Claude" />
+<img src="skills/jrmdevstory/docs/badges/tile-remotion.svg" alt="Remotion" />
+<img src="skills/jrmdevstory/docs/badges/tile-three.svg" alt="three.js" />
+<img src="skills/jrmdevstory/docs/badges/tile-react.svg" alt="React" />
+<img src="skills/jrmdevstory/docs/badges/tile-ts.svg" alt="TypeScript" />
 <br>
-<img src="docs/badges/tile-node.svg" alt="Node.js" />
-<img src="docs/badges/tile-py.svg" alt="Python" />
-<img src="docs/badges/tile-ff.svg" alt="FFmpeg" />
-<img src="docs/badges/tile-el.svg" alt="ElevenLabs" />
-<img src="docs/badges/tile-fish.svg" alt="Fish Audio" />
+<img src="skills/jrmdevstory/docs/badges/tile-node.svg" alt="Node.js" />
+<img src="skills/jrmdevstory/docs/badges/tile-py.svg" alt="Python" />
+<img src="skills/jrmdevstory/docs/badges/tile-ff.svg" alt="FFmpeg" />
+<img src="skills/jrmdevstory/docs/badges/tile-el.svg" alt="ElevenLabs" />
+<img src="skills/jrmdevstory/docs/badges/tile-fish.svg" alt="Fish Audio" />
 
 </div>
 
@@ -299,10 +301,10 @@ Put options on the first line of any command.
 
 | Service | Used for | Needed? |
 |:---|:---|:---|
-| <img src="docs/badges/elevenlabs.svg" alt="ElevenLabs" /> | AI voiceover, a different voice per character | One voice service, or your own recording |
-| <img src="docs/badges/fishaudio.svg" alt="Fish Audio" /> | AI voiceover (alternative) | Optional |
-| <img src="docs/badges/claude.svg" alt="Claude" /> | Runs the skills, writes and stages the story | Yes |
-| <img src="docs/badges/ffmpeg.svg" alt="FFmpeg" /> | Encoding the fast 3D shots | For 3D export on your PC |
+| <img src="skills/jrmdevstory/docs/badges/elevenlabs.svg" alt="ElevenLabs" /> | AI voiceover, a different voice per character | One voice service, or your own recording |
+| <img src="skills/jrmdevstory/docs/badges/fishaudio.svg" alt="Fish Audio" /> | AI voiceover (alternative) | Optional |
+| <img src="skills/jrmdevstory/docs/badges/claude.svg" alt="Claude" /> | Runs the skills, writes and stages the story | Yes |
+| <img src="skills/jrmdevstory/docs/badges/ffmpeg.svg" alt="FFmpeg" /> | Encoding the fast 3D shots | For 3D export on your PC |
 
 ```env
 # .env
@@ -369,7 +371,7 @@ Jhames Rhonnielle Martin. You may post the videos you make.
 
 <div align="center">
 
-<img src="docs/logo.png" width="96" />
+<img src="skills/jrmdevstory/docs/logo.png" width="96" />
 
 **Created and maintained by Jhames Rhonnielle Martin (JrmDev)**
 

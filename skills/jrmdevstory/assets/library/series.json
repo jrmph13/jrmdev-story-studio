@@ -1,0 +1,5 @@
+{
+  "_paliwanag": "Series bible: para sa bawat series, ang cast ids, rooms, style, mode, at buod ng bawat part. I-update pagkatapos ng bawat part para tuloy-tuloy ang kwento.",
+  "halimbawa": {"title": "Ang Lata ni Lola", "style": "kwentoHD", "mode": "3d", "cast": ["lolaNena", "juan"], "rooms": ["salaPinoy", "kusinaPinoy"],
+    "parts": [{"part": 1, "summary": "Nag-iipon si Lola sa lata ng gatas para kay Juan.", "cliffhanger": "Nawala ang lata."}]}
+}

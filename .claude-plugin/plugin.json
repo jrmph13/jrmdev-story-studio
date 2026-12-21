@@ -1,0 +1,21 @@
+{
+  "name": "jrmdev-story-studio",
+  "displayName": "JrmDev Story Studio",
+  "version": "1.0.0",
+  "description": "Paste a story, get a finished animated video. 10 skills for 2D and 3D Filipino story videos with AI voice, captions, music, thumbnails and post captions.",
+  "author": {
+    "name": "Jhames Rhonnielle Martin"
+  },
+  "license": "LicenseRef-JrmDev-All-Rights-Reserved",
+  "keywords": [
+    "animation",
+    "story",
+    "video",
+    "remotion",
+    "threejs",
+    "filipino",
+    "tagalog",
+    "jrmdev"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

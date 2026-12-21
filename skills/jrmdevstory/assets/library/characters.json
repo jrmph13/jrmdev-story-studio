@@ -1,0 +1,5 @@
+{
+  "_paliwanag": "Mga paulit-ulit na character ng user. Kopyahin ang entry sa story.cast gamit ang parehong id. Idagdag dito kapag sinabi ng user na 'i-save si ...'.",
+  "lolaNena": {"name": "Lola Nena", "hair": "bun", "hairColor": "#9A9A9A", "outfit": "dress", "outfitColor": "#B08CC8", "glasses": true, "age": "old", "skin": "#F1E2E2", "acc": ["earrings"], "voiceType": "oldWoman"},
+  "juan": {"name": "Juan", "hair": "spiky", "hairColor": "#4A2E1C", "outfit": "schoolBoy", "idName": "Juan", "skin": "#C98A55", "acc": ["backpack"], "voiceType": "teen"}
+}

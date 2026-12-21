@@ -1,0 +1,109 @@
+{
+ "title": "Section C",
+ "mode": "3d",
+ "style": "eskwela",
+ "cast": {
+  "juan": {
+   "hair": "spiky",
+   "hairColor": "#4A2E1C",
+   "headband": "#3A2A22",
+   "outfit": "schoolBoy",
+   "idName": "Juan"
+  },
+  "liza": {
+   "hair": "braids",
+   "hairColor": "#3A2418",
+   "outfit": "schoolGirl",
+   "idName": "Liza",
+   "skin": "#D29A64"
+  },
+  "ben": {
+   "hair": "buzz",
+   "hairColor": "#2A1A12",
+   "outfit": "schoolBoy",
+   "idName": "Ben",
+   "skin": "#B87A48"
+  },
+  "bea": {
+   "hair": "ponytail",
+   "hairColor": "#2A1A12",
+   "outfit": "schoolGirl",
+   "idName": "Bea",
+   "skin": "#D9A06C"
+  }
+ },
+ "shots": [
+  {
+   "text": "Unang araw ng klase.",
+   "room": "classroom",
+   "shot": "MS",
+   "angle": "left",
+   "particles": "dust",
+   "chars": [
+    {
+     "id": "juan",
+     "expression": "happy",
+     "pose": "wave"
+    }
+   ]
+  },
+  {
+   "text": "Tahimik na nagsusulat si Ben.",
+   "room": "classroom",
+   "shot": "MS",
+   "angle": "right",
+   "chars": [
+    {
+     "id": "ben",
+     "expression": "neutral",
+     "seat": "schoolChair",
+     "pose": "sitWrite"
+    }
+   ]
+  },
+  {
+   "text": "Wala nang pasok bukas!",
+   "room": "classroom",
+   "shot": "WS",
+   "angle": "dutch",
+   "particles": "confetti",
+   "chars": [
+    {
+     "id": "bea",
+     "expression": "happy",
+     "pose": "wave"
+    },
+    {
+     "id": "liza",
+     "expression": "happy",
+     "pose": "raiseHand"
+    },
+    {
+     "id": "juan",
+     "expression": "shocked",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "text": "Kitang kita mula sa taas.",
+   "room": "classroom",
+   "shot": "FS",
+   "angle": "top",
+   "chars": [
+    {
+     "id": "ben",
+     "expression": "happy",
+     "seat": "schoolChair",
+     "pose": "sitRaiseHand"
+    },
+    {
+     "id": "liza",
+     "expression": "happy",
+     "seat": "schoolChair",
+     "pose": "sitWrite"
+    }
+   ]
+  }
+ ]
+}
