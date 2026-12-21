@@ -390,5 +390,5 @@ See [LICENSE.txt](LICENSE.txt) for the full terms.
 
 <div align="center">
 <br>
-<sub>Made in the Philippines by <b>JrmDev</b></sub>
+<sub>Made with ❤️ in the Philippines by <b>JrmDev</b></sub>
 </div>
