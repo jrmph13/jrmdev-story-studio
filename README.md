@@ -2,7 +2,7 @@
 
 <img src="skills/jrmdevstory/docs/banner.png" alt="JrmDev: paste a story, get a finished animated video" width="100%" />
 
-# JrmDev Skills
+# JrmDev Skills PH
 
 ### Paste a story. Get a finished animated video.
 
